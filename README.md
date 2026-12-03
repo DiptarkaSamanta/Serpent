@@ -1,6 +1,18 @@
 # NEON SERPENT — BEYOND THE GRID
 
+[![Play Live](https://img.shields.io/badge/PLAY%20LIVE-NEON%20SERPENT-00f0ff?style=for-the-badge)](https://diptarkasamanta.github.io/Serpent/)
+
+**Play Online:** https://diptarkasamanta.github.io/Serpent/
+
 A 3D cybernetic arcade snake game built with **HTML5, CSS3, JavaScript ES Modules, Three.js, GSAP, Web Audio API, and LocalStorage**, served cleanly via Python without requiring Node.js or npm.
+
+## In-Game Screenshots
+
+![Neon Serpent Main Menu](assets/screenshots/hero-menu.png)
+
+| Boss Rush — Dragon Serpent vs Pyro-Wyrm MK.I | Serpent Architectures Selection |
+| :---: | :---: |
+| ![Dragon Serpent Boss Rush](assets/screenshots/gameplay-dragon-boss.png) | ![Serpent Architectures](assets/screenshots/serpent-architectures.png) |
 
 ## Quick Start
 
